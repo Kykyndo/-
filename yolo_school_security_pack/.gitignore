@@ -1,0 +1,21 @@
+venv*
+datasets/
+runs/
+__pycache__/
+*.pt
+*.cache
+
+# large files / generated
+*.mp4
+*.avi
+*.mov
+*.mkv
+outputs/
+runs/
+datasets/
+*.pt
+
+# venv/cache
+venv/
+venv311/
+__pycache__/
