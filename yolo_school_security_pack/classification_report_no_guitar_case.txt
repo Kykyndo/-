@@ -1,0 +1,13 @@
+=== Classification-style report (excluded: guitar_case) ===
+class                  P        R       F1    support
+handgun            0.952    0.909    0.930         22
+rifle              0.970    0.990    0.980         98
+knife              1.000    0.889    0.941         27
+box                0.957    0.974    0.966        115
+backpack           0.925    0.961    0.942         51
+suitcase           0.917    0.846    0.880         26
+bag                0.946    0.946    0.946         74
+
+Summary:
+macro avg     P=0.952 R=0.931 F1=0.941
+weighted avg  P=0.954 R=0.954 F1=0.954

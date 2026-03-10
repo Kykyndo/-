@@ -1,0 +1,28 @@
+=== Detection metrics ===
+mAP50-95: 0.4289
+mAP50   : 0.6486
+
+Per-class AP50-95:
+ 0 handgun         AP50-95=0.6025
+ 1 rifle           AP50-95=0.3616
+ 2 knife           AP50-95=0.5159
+ 3 box             AP50-95=0.3265
+ 4 backpack        AP50-95=0.2865
+ 5 suitcase        AP50-95=0.3905
+ 6 bag             AP50-95=0.5188
+ 7 guitar_case     AP50-95=0.4289
+
+=== Classification-style report (from detection matching) ===
+class                  P        R       F1    support
+handgun            0.952    0.909    0.930         22
+rifle              0.970    0.990    0.980         98
+knife              1.000    0.889    0.941         27
+box                0.957    0.974    0.966        115
+backpack           0.925    0.961    0.942         51
+suitcase           0.917    0.846    0.880         26
+bag                0.946    0.946    0.946         74
+guitar_case        0.000    0.000    0.000          0
+
+Summary:
+macro avg    P=0.833 R=0.814 F1=0.823
+weighted avg P=0.954 R=0.954 F1=0.954
